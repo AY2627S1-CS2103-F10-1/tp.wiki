@@ -36,11 +36,13 @@ git push -u origin <branch-name>
 
 Open a PR from your fork’s task branch to the team repo’s `master` branch.
 
-* A matching issue is encouraged, not required: issues track planned work; PRs track work in progress. An issue lets the team discuss, assign, and schedule the task in advance.
+* Request `@developers` as a reviewer; GitHub automatically assigns a team member using round-robin.
 * If an issue exists, match the PR title to it. Describe the change and relevant verification.
 * Add `Fixes #<issue-number>` to close the issue automatically when the PR is merged.
 * Assign the PR to the iteration milestone. The author owns it; no PR assignee is needed.
 * Use a draft PR if the change is not ready. Use one branch per PR and minimize overlap so parallel PRs can be reviewed and merged independently.
+
+A matching issue is encouraged, but not required: issues track planned work; PRs track work in progress. An issue lets the team discuss, assign, and schedule the task in advance.
 
 ## 6. Review the PR
 
@@ -87,4 +89,4 @@ For early tP iterations, use the forking workflow above. The course permits swit
 
 **References:** [Week 7 workflow practice](https://nus-cs2103-ay2627-s1.github.io/website/schedule/week7/project.html#tp-practice-iteration-v1-1) · [GitHub issue, PR, and milestone guidance](https://nus-cs2103-ay2627-s1.github.io/website/admin/appendixE-gitHub.html#tp-project-schedule-tracking)
 
-**Contributor guide:** [Guidelines for LLMs editing this wiki](LLM-Guidelines)
+**Contributor guide:** [Guidelines for LLMs editing this wiki](AGENTS)
