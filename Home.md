@@ -86,3 +86,5 @@ Assign incoming PRs to the iteration milestone. Move issues and PRs into or out 
 For early tP iterations, use the forking workflow above. The course permits switching to a centralized workflow after `v1.3`, if the team chooses.
 
 **References:** [Week 7 workflow practice](https://nus-cs2103-ay2627-s1.github.io/website/schedule/week7/project.html#tp-practice-iteration-v1-1) · [GitHub issue, PR, and milestone guidance](https://nus-cs2103-ay2627-s1.github.io/website/admin/appendixE-gitHub.html#tp-project-schedule-tracking)
+
+**Contributor guide:** [Guidelines for LLMs editing this wiki](LLM-Guidelines)
